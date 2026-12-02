@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://alshifa.surge.sh/sitemap.xml
